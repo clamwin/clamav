@@ -2033,7 +2033,7 @@ cl_error_t cli_ac_scanbuff(
                                                         // Max-files limit is disabled.
                                                     } else if ((*ftoffset)->cnt >= ctx->engine->maxfiles) {
                                                         if (UNLIKELY(cli_get_debug_flag())) {
-                                                            cli_dbgmsg("ac_addtype: Can't add %s type at offset " STDu64 " to list of embedded type matches. Reached maxfiles limit of %u\n", cli_ftname(type), (*ftoffset)->offset, ctx->engine->maxfiles);
+                                                            cli_dbgmsg("ac_addtype: Can't add %s type at offset " STDu64 " to list of embedded type matches. Reached maxfiles limit of %u\n", cli_ftname(type), (uint64_t)(*ftoffset)->offset, ctx->engine->maxfiles);
                                                         }
                                                         too_many_types = true;
                                                     }
@@ -2041,7 +2041,7 @@ cl_error_t cli_ac_scanbuff(
                                                     // Limit the number of type matches using MAX_EMBEDDED_OBJ.
                                                     if ((*ftoffset)->cnt >= MAX_EMBEDDED_OBJ) {
                                                         if (UNLIKELY(cli_get_debug_flag())) {
-                                                            cli_dbgmsg("ac_addtype: Can't add %s type at offset " STDu64 " to list of embedded type matches. Reached MAX_EMBEDDED_OBJ limit of %u\n", cli_ftname(type), (*ftoffset)->offset, MAX_EMBEDDED_OBJ);
+                                                            cli_dbgmsg("ac_addtype: Can't add %s type at offset " STDu64 " to list of embedded type matches. Reached MAX_EMBEDDED_OBJ limit of %u\n", cli_ftname(type), (uint64_t)(*ftoffset)->offset, MAX_EMBEDDED_OBJ);
                                                         }
                                                         too_many_types = true;
                                                     }
@@ -2151,7 +2151,7 @@ cl_error_t cli_ac_scanbuff(
                                                     // Max-files limit is disabled.
                                                 } else if ((*ftoffset)->cnt >= ctx->engine->maxfiles) {
                                                     if (UNLIKELY(cli_get_debug_flag())) {
-                                                        cli_dbgmsg("ac_addtype: Can't add %s type at offset " STDu64 " to list of embedded type matches. Reached maxfiles limit of %u\n", cli_ftname(type), (*ftoffset)->offset, ctx->engine->maxfiles);
+                                                        cli_dbgmsg("ac_addtype: Can't add %s type at offset " STDu64 " to list of embedded type matches. Reached maxfiles limit of %u\n", cli_ftname(type), (uint64_t)(*ftoffset)->offset, ctx->engine->maxfiles);
                                                     }
                                                     too_many_types = true;
                                                 }
@@ -2159,7 +2159,7 @@ cl_error_t cli_ac_scanbuff(
                                                 // Limit the number of type matches using MAX_EMBEDDED_OBJ.
                                                 if ((*ftoffset)->cnt >= MAX_EMBEDDED_OBJ) {
                                                     if (UNLIKELY(cli_get_debug_flag())) {
-                                                        cli_dbgmsg("ac_addtype: Can't add %s type at offset " STDu64 " to list of embedded type matches. Reached MAX_EMBEDDED_OBJ limit of %u\n", cli_ftname(type), (*ftoffset)->offset, MAX_EMBEDDED_OBJ);
+                                                        cli_dbgmsg("ac_addtype: Can't add %s type at offset " STDu64 " to list of embedded type matches. Reached MAX_EMBEDDED_OBJ limit of %u\n", cli_ftname(type), (uint64_t)(*ftoffset)->offset, MAX_EMBEDDED_OBJ);
                                                     }
                                                     too_many_types = true;
                                                 }
